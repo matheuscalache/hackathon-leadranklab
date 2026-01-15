@@ -1,0 +1,11 @@
+@Lead_Triage_NLP_API_HostAddress = http://localhost:5144
+
+### Get Vocabulary
+GET {{Lead_Triage_NLP_API_HostAddress}}/vocabulary
+Accept: application/json
+
+### Get Contact Requests
+GET {{Lead_Triage_NLP_API_HostAddress}}/contact-requests
+Accept: application/json
+
+###
