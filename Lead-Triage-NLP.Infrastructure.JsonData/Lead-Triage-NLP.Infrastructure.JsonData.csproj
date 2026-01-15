@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>Lead_Triage_NLP.Infrastructure.JsonData</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="Data\**\*" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../Lead-Triage-NLP.Application/Lead-Triage-NLP.Application.csproj" />
+    <ProjectReference Include="../Lead-Triage-NLP.Domain/Lead-Triage-NLP.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

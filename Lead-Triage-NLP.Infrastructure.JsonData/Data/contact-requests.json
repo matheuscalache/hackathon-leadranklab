@@ -1,0 +1,746 @@
+{
+  "messages": [
+    {
+      "id": "375e4975-9175-4bc3-b2ae-44fb68b1492f",
+      "email": "matheuscalache@funda.nl",
+      "phoneNumber": "+31 6 12345678",
+      "dateCreated": "2025-12-09T14:23:17Z",
+      "message": "Hello, not looking to move right away, just browsing for now. Maybe next year I'll consider relocating. When you have time, could you send me some information, details, photos, floor plan, and energy label?"
+    },
+    {
+      "id": "f1a2b3c4-d5e6-4f7a-8b9c-0d1e2f3a4b5c",
+      "email": "j.vandenberg@email.nl",
+      "phoneNumber": "+31 6 23456789",
+      "dateCreated": "2025-12-10T09:45:32Z",
+      "message": "Hello, I saw the listing for Prinsengracht 214 and I'm very interested. We have already sold our current apartment and would like to schedule a viewing this week if possible. Please let me know the available times."
+    },
+    {
+      "id": "a2b3c4d5-e6f7-4a8b-9c0d-1e2f3a4b5c6d",
+      "email": "maria.jansen@outlook.com",
+      "phoneNumber": "+31 6 42216084",
+      "dateCreated": "2025-12-10T16:12:08Z",
+      "message": "Good afternoon, I'm considering making an offer on the property at Beethovenstraat 88. My mortgage is pre approved and I'd like more information about the VvE and any upcoming maintenance."
+    },
+    {
+      "id": "b3c4d5e6-f7a8-4b9c-0d1e-2f3a4b5c6d7e",
+      "email": "s.dekker@gmail.com",
+      "phoneNumber": "+31 6 71674169",
+      "dateCreated": "2025-12-08T11:30:45Z",
+      "message": "Hi, I'm planning to move to Amsterdam in the next two months for work. Could you tell me if the apartment on Jan van Galenstraat is still available and what the next steps would be for a viewing?"
+    },
+    {
+      "id": "c4d5e6f7-a8b9-4c0d-1e2f-3a4b5c6d7e8f",
+      "email": "piet.bakker@hotmail.com",
+      "phoneNumber": "+31 6 52324727",
+      "dateCreated": "2025-12-07T13:18:54Z",
+      "message": "Hello, I'm browsing options in the area and just wanted to ask if you have any similar listings coming to the market soon. Not looking to move right away."
+    },
+    {
+      "id": "d5e6f7a8-b9c0-4d1e-2f3a-4b5c6d7e8f9a",
+      "email": "laura.visser@icloud.com",
+      "phoneNumber": "+31 6 28478171",
+      "dateCreated": "2025-12-10T08:07:21Z",
+      "message": "Hi, we're searching urgently as we're expecting a baby in August. The property on Kinkerstraat looks ideal. Could we book a viewing this weekend? Also, is there storage space for a stroller?"
+    },
+    {
+      "id": "e6f7a8b9-c0d1-4e2f-3a4b-5c6d7e8f9a0b",
+      "email": "thomas.smit@proton.me",
+      "phoneNumber": "+31 6 17051352",
+      "dateCreated": "2025-12-06T19:42:36Z",
+      "message": "Hi, I like the place at Frans Halsstraat but it seems priced slightly above my range. Is the seller open to negotiation or a lower offer? Just trying to understand if it's worth continuing."
+    },
+    {
+      "id": "f7a8b9c0-d1e2-4f3a-4b5c-6d7e8f9a0b1c",
+      "email": "emma.devries@yahoo.com",
+      "phoneNumber": "+31 6 44841631",
+      "dateCreated": "2025-12-05T15:55:12Z",
+      "message": "Hello, I'm not familiar with the buying process in the Netherlands. Before scheduling a viewing, could you explain how bidding works and what documents are needed?"
+    },
+    {
+      "id": "a8b9c0d1-e2f3-4a4b-5c6d-7e8f9a0b1c2d",
+      "email": "r.jong@ziggo.nl",
+      "phoneNumber": "+31 6 14469674",
+      "dateCreated": "2025-12-10T07:28:49Z",
+      "message": "Good morning, I'd like to arrange a viewing for the house on Willem de Zwijgerlaan. I'm flexible with timing and can come today or tomorrow. Please confirm the earliest option."
+    },
+    {
+      "id": "b9c0d1e2-f3a4-4b5c-6d7e-8f9a0b1c2d3e",
+      "email": "anna.peters@live.nl",
+      "phoneNumber": "+31 6 41990235",
+      "dateCreated": "2025-12-04T10:33:27Z",
+      "message": "Hi, I'm exploring possibilities for relocating to Utrecht next year. The flat on Croeselaan caught my eye. Could you send the floor plan and energy label?"
+    },
+    {
+      "id": "c0d1e2f3-a4b5-4c6d-7e8f-9a0b1c2d3e4f",
+      "email": "m.bosman@xs4all.nl",
+      "phoneNumber": "+31 6 51074302",
+      "dateCreated": "2025-12-09T17:14:03Z",
+      "message": "Hello, I came across the listing on your site and it looks interesting. Could you share more photos or details when you have time?"
+    },
+    {
+      "id": "d1e2f3a4-b5c6-4d7e-8f9a-0b1c2d3e4f5a",
+      "email": "hans.mulder@gmail.com",
+      "phoneNumber": "+31 6 91185565",
+      "dateCreated": "2025-11-01T09:15:22Z",
+      "message": "Good morning, I need to relocate immediately for a new job starting next week. Is the apartment on Overtoom available right away? Can we expedite the viewing process?"
+    },
+    {
+      "id": "e2f3a4b5-c6d7-4e8f-9a0b-1c2d3e4f5a6b",
+      "email": "sophie.klein@hotmail.com",
+      "phoneNumber": "+31 6 23638768",
+      "dateCreated": "2025-11-02T14:32:17Z",
+      "message": "Hi, just looking at different neighborhoods. Not in a hurry to buy, maybe in a few months. Could you send information about properties in Zuid?"
+    },
+    {
+      "id": "f3a4b5c6-d7e8-4f9a-0b1c-2d3e4f5a6b7c",
+      "email": "joost.vandam@outlook.com",
+      "phoneNumber": "+31 6 27460046",
+      "dateCreated": "2025-11-03T10:45:33Z",
+      "message": "Hello, we're very interested in the house on Vondelstraat. We sold our home last month and have financing ready. Can we schedule a viewing for tomorrow?"
+    },
+    {
+      "id": "a4b5c6d7-e8f9-4a0b-1c2d-3e4f5a6b7c8d",
+      "email": "ingrid.bos@gmail.com",
+      "phoneNumber": "+31 6 98176473",
+      "dateCreated": "2025-11-04T16:20:41Z",
+      "message": "Hi, I'm interested but the price seems high for the area. Are you open to offers below the asking price?"
+    },
+    {
+      "id": "b5c6d7e8-f9a0-4b1c-2d3e-4f5a6b7c8d9e",
+      "email": "robert.hendriks@yahoo.com",
+      "phoneNumber": "+31 6 29788593",
+      "dateCreated": "2025-11-05T11:55:28Z",
+      "message": "Good afternoon, I saw your listing for the studio on Rijnstraat. I'm a student looking to rent, not buy. Do you handle rentals as well?"
+    },
+    {
+      "id": "c6d7e8f9-a0b1-4c2d-3e4f-5a6b7c8d9eaf",
+      "email": "lisa.vos@proton.me",
+      "phoneNumber": "+31 6 55623759",
+      "dateCreated": "2025-11-06T08:12:15Z",
+      "message": "Hello, my husband and I want to make an offer on the Amstelveenseweg property. We're pre-approved and very motivated. What's your availability for negotiation?"
+    },
+    {
+      "id": "d7e8f9a0-b1c2-4d3e-4f5a-6b7c8d9eafb0",
+      "email": "frank.dijkstra@icloud.com",
+      "phoneNumber": "+31 6 37084190",
+      "dateCreated": "2025-11-07T13:40:52Z",
+      "message": "Hi, I'm curious about the neighborhood. Could you tell me about schools and public transport nearby? Not ready to view yet."
+    },
+    {
+      "id": "e8f9a0b1-c2d3-4e4f-5a6b-7c8d9eafb0c1",
+      "email": "petra.jansen@live.nl",
+      "phoneNumber": "+31 6 28125694",
+      "dateCreated": "2025-11-08T17:05:33Z",
+      "message": "Good evening, we're relocating from Rotterdam next month. The house on Weteringschans is perfect! Can we view it this weekend? We're ready to proceed quickly."
+    },
+    {
+      "id": "f9a0b1c2-d3e4-4f5a-6b7c-8d9eafb0c1d2",
+      "email": "koen.bakker@ziggo.nl",
+      "phoneNumber": "+31 6 85113533",
+      "dateCreated": "2025-11-09T09:22:47Z",
+      "message": "Hello, just browsing for now. Might be interested in buying in about 6 months or so. Can you add me to your mailing list?"
+    },
+    {
+      "id": "a0b1c2d3-e4f5-4a6b-7c8d-9eafb0c1d2e3",
+      "email": "maaike.dejong@xs4all.nl",
+      "phoneNumber": "+31 6 95554487",
+      "dateCreated": "2025-11-10T12:18:09Z",
+      "message": "Hi, I need to schedule a viewing ASAP. We're looking at multiple properties this week and want to make a decision by Friday. Available tomorrow?"
+    },
+    {
+      "id": "b1c2d3e4-f5a6-4b7c-8d9e-afb0c1d2e3f4",
+      "email": "tim.vermeer@gmail.com",
+      "phoneNumber": "+31 6 36226459",
+      "dateCreated": "2025-11-11T15:33:24Z",
+      "message": "Good afternoon, the property looks nice but could you clarify the maintenance costs and monthly VvE fees?"
+    },
+    {
+      "id": "c2d3e4f5-a6b7-4c8d-9eaf-b0c1d2e3f4a5",
+      "email": "sanne.linden@hotmail.com",
+      "phoneNumber": "+31 6 62118966",
+      "dateCreated": "2025-11-12T10:47:56Z",
+      "message": "Hello, I'm interested in the apartment but I'm currently abroad. Can we do a virtual tour or video call showing first?"
+    },
+    {
+      "id": "d3e4f5a6-b7c8-4d9e-afb0-c1d2e3f4a5b6",
+      "email": "lars.vandenberg@outlook.com",
+      "phoneNumber": "+31 6 65267915",
+      "dateCreated": "2025-11-13T08:55:12Z",
+      "message": "Hi, we absolutely love this property! We have cash ready and can close within two weeks. When can we make an offer?"
+    },
+    {
+      "id": "e4f5a6b7-c8d9-4eaf-b0c1-d2e3f4a5b6c7",
+      "email": "emma.schouten@yahoo.com",
+      "phoneNumber": "+31 6 27395886",
+      "dateCreated": "2025-11-14T14:28:37Z",
+      "message": "Good afternoon, I saw the listing and it's interesting. Could you send the energy label and any inspection reports when you get a chance?"
+    },
+    {
+      "id": "f5a6b7c8-d9ea-4fb0-c1d2-e3f4a5b6c7d8",
+      "email": "jan.smit@proton.me",
+      "phoneNumber": "+31 6 49172369",
+      "dateCreated": "2025-11-15T11:12:43Z",
+      "message": "Hello, just exploring options in different cities. Not sure if Amsterdam is for me yet. Do you have similar properties in Utrecht or Den Haag?"
+    },
+    {
+      "id": "a6b7c8d9-eafb-40c1-d2e3-f4a5b6c7d8e9",
+      "email": "nina.koning@icloud.com",
+      "phoneNumber": "+31 6 04121563",
+      "dateCreated": "2025-11-16T16:45:21Z",
+      "message": "Hi, I'm a first-time buyer and need guidance through the entire process. Can we schedule a meeting to discuss the property and steps involved?"
+    },
+    {
+      "id": "b7c8d9ea-fb0c-41d2-e3f4-a5b6c7d8e9fa",
+      "email": "david.visser@live.nl",
+      "phoneNumber": "+31 6 56227221",
+      "dateCreated": "2025-11-17T09:30:55Z",
+      "message": "Good morning, we're expecting our second child and need more space urgently. The house on Govert Flinckstraat is ideal. Can we view it today or tomorrow?"
+    },
+    {
+      "id": "c8d9eafb-0c1d-42e3-f4a5-b6c7d8e9fab0",
+      "email": "sarah.dekker@ziggo.nl",
+      "phoneNumber": "+31 6 10531438",
+      "dateCreated": "2025-11-18T13:22:16Z",
+      "message": "Hi, I noticed the property has been listed for a while. Is the seller flexible on price? What's the lowest they might accept?"
+    },
+    {
+      "id": "d9eafb0c-1d2e-43f4-a5b6-c7d8e9fab0c1",
+      "email": "mark.peters@xs4all.nl",
+      "phoneNumber": "+31 6 93149021",
+      "dateCreated": "2025-11-19T10:05:48Z",
+      "message": "Hello, just curious about the general market in Amsterdam. Not actively looking but keeping an eye out. Could you send neighborhood reports?"
+    },
+    {
+      "id": "eafb0c1d-2e3f-44a5-b6c7-d8e9fab0c1d2",
+      "email": "julia.vanleeuwen@gmail.com",
+      "phoneNumber": "+31 6 62432324",
+      "dateCreated": "2025-11-20T15:18:39Z",
+      "message": "Good afternoon, we need to move urgently due to my job relocation. The apartment is perfect. Can we submit an offer today? We're fully financed."
+    },
+    {
+      "id": "fb0c1d2e-3f4a-45b6-c7d8-e9fab0c1d2e3",
+      "email": "peter.bosman@hotmail.com",
+      "phoneNumber": "+31 6 36574321",
+      "dateCreated": "2025-11-21T08:42:27Z",
+      "message": "Hi, I'm comparing several properties in the area. Could you send more interior photos and the exact square footage?"
+    },
+    {
+      "id": "0c1d2e3f-4a5b-46c7-d8e9-fab0c1d2e3f4",
+      "email": "anna.mulder@outlook.com",
+      "phoneNumber": "+31 6 23269885",
+      "dateCreated": "2025-11-22T12:57:14Z",
+      "message": "Hello, we're downsizing after our kids moved out. The apartment looks suitable but we need to sell our current house first. Can we still view it?"
+    },
+    {
+      "id": "1d2e3f4a-5b6c-47d8-e9fa-b0c1d2e3f4a5",
+      "email": "thomas.klein@yahoo.com",
+      "phoneNumber": "+31 6 29258931",
+      "dateCreated": "2025-11-23T17:35:52Z",
+      "message": "Hi, just browsing different listings. Maybe interested in a year or two. Do you have open houses scheduled?"
+    },
+    {
+      "id": "2e3f4a5b-6c7d-48e9-fab0-c1d2e3f4a5b6",
+      "email": "lisa.dejong@proton.me",
+      "phoneNumber": "+31 6 83063807",
+      "dateCreated": "2025-11-24T11:08:33Z",
+      "message": "Good morning, I'm very interested! My current lease ends in January and I need to move fast. Can we schedule multiple viewings to decide quickly?"
+    },
+    {
+      "id": "3f4a5b6c-7d8e-49fa-b0c1-d2e3f4a5b6c7",
+      "email": "mike.bakker@icloud.com",
+      "phoneNumber": "+31 6 61133022",
+      "dateCreated": "2025-11-25T14:44:19Z",
+      "message": "Hello, the property looks interesting but I'm concerned about the location. How's the noise level? Are there any busy roads nearby?"
+    },
+    {
+      "id": "4a5b6c7d-8e9f-4ab0-c1d2-e3f4a5b6c7d8",
+      "email": "eva.janssen@live.nl",
+      "phoneNumber": "+31 6 48354502",
+      "dateCreated": "2025-11-26T09:27:41Z",
+      "message": "Hi, we're international buyers relocating to Amsterdam. What's the process for non-Dutch residents? Do we need special documentation?"
+    },
+    {
+      "id": "5b6c7d8e-9fab-40c1-d2e3-f4a5b6c7d8e9",
+      "email": "rob.vos@ziggo.nl",
+      "phoneNumber": "+31 6 44708881",
+      "dateCreated": "2025-11-27T16:11:08Z",
+      "message": "Good afternoon, I want to make an offer but need to see the property first. What's the earliest viewing slot available this week?"
+    },
+    {
+      "id": "6c7d8e9f-ab0c-41d2-e3f4-a5b6c7d8e9fa",
+      "email": "karen.hendriks@xs4all.nl",
+      "phoneNumber": "+31 6 63643137",
+      "dateCreated": "2025-11-28T10:53:25Z",
+      "message": "Hello, just wondering if you expect more listings in this neighborhood soon? We're flexible on timing."
+    },
+    {
+      "id": "7d8e9fab-0c1d-42e3-f4a5-b6c7d8e9fab0",
+      "email": "lucas.dijkstra@gmail.com",
+      "phoneNumber": "+31 6 34620152",
+      "dateCreated": "2025-11-29T13:29:47Z",
+      "message": "Hi, we're selling our place in Haarlem and looking to move to Amsterdam. The house is exactly what we need! Can we view it this weekend?"
+    },
+    {
+      "id": "8e9fab0c-1d2e-43f4-a5b6-c7d8e9fab0c1",
+      "email": "sophie.vermeer@hotmail.com",
+      "phoneNumber": "+31 6 86544060",
+      "dateCreated": "2025-11-30T08:15:36Z",
+      "message": "Good morning, I'm interested but need to understand all the costs involved. Could you provide a breakdown of taxes, fees, and other expenses?"
+    },
+    {
+      "id": "9fab0c1d-2e3f-44a5-b6c7-d8e9fab0c1d2",
+      "email": "marco.schouten@outlook.com",
+      "phoneNumber": "+31 6 77141197",
+      "dateCreated": "2025-12-01T15:47:22Z",
+      "message": "Hello, just looking around. Not planning to move until next year but keeping track of market prices."
+    },
+    {
+      "id": "ab0c1d2e-3f4a-45b6-c7d8-e9fab0c1d2e3",
+      "email": "amy.linden@yahoo.com",
+      "phoneNumber": "+31 6 26098184",
+      "dateCreated": "2025-12-02T11:22:09Z",
+      "message": "Hi, we need to move within the next two weeks! Is this property available immediately? We have everything ready to proceed."
+    },
+    {
+      "id": "b0c1d2e3-f4a5-46c7-d8e9-fab0c1d2e3f4",
+      "email": "alex.koning@proton.me",
+      "phoneNumber": "+31 6 24913378",
+      "dateCreated": "2025-12-02T17:38:54Z",
+      "message": "Good evening, I'm comparing different areas. Could you send information about local amenities, shops, and restaurants nearby?"
+    },
+    {
+      "id": "c1d2e3f4-a5b6-47d8-e9fa-b0c1d2e3f4a5",
+      "email": "daniel.visser@icloud.com",
+      "phoneNumber": "+31 6 60448255",
+      "dateCreated": "2025-12-03T09:50:17Z",
+      "message": "Hello, the apartment looks great but we need parking. Is there a parking space included or available nearby?"
+    },
+    {
+      "id": "d2e3f4a5-b6c7-48e9-fab0-c1d2e3f4a5b6",
+      "email": "maria.smit@live.nl",
+      "phoneNumber": "+31 6 66773646",
+      "dateCreated": "2025-12-03T14:06:33Z",
+      "message": "Hi, I'm interested in investing in property. Is this suitable for rental income? What's the expected return?"
+    },
+    {
+      "id": "e3f4a5b6-c7d8-49fa-b0c1-d2e3f4a5b6c7",
+      "email": "paul.dekker@ziggo.nl",
+      "phoneNumber": "+31 6 63060459",
+      "dateCreated": "2025-12-04T10:41:28Z",
+      "message": "Good morning, we love the property and want to make an offer above asking price. Can we schedule an urgent meeting to discuss?"
+    },
+    {
+      "id": "f4a5b6c7-d8e9-4ab0-c1d2-e3f4a5b6c7d8",
+      "email": "sandra.peters@xs4all.nl",
+      "phoneNumber": "+31 6 42122384",
+      "dateCreated": "2025-12-04T16:25:51Z",
+      "message": "Hello, just browsing for ideas. Planning to buy maybe next summer. Do you offer consultation services for first-time buyers?"
+    },
+    {
+      "id": "a5b6c7d8-e9fa-4b0c-1d2e-3f4a5b6c7d8e",
+      "email": "chris.bosman@gmail.com",
+      "phoneNumber": "+31 6 95706816",
+      "dateCreated": "2025-12-05T08:18:42Z",
+      "message": "Hi, I noticed some renovation work in the photos. What exactly was renovated and when? Are there any warranties?"
+    },
+    {
+      "id": "b6c7d8e9-fab0-4c1d-2e3f-4a5b6c7d8e9f",
+      "email": "jessica.mulder@hotmail.com",
+      "phoneNumber": "+31 6 25127807",
+      "dateCreated": "2025-12-05T13:52:19Z",
+      "message": "Good afternoon, we're relocating from abroad next month. The property is perfect! Can we proceed with the purchase remotely?"
+    },
+    {
+      "id": "c7d8e9fa-b0c1-4d2e-3f4a-5b6c7d8e9fa0",
+      "email": "steven.klein@outlook.com",
+      "phoneNumber": "+31 6 41486965",
+      "dateCreated": "2025-12-06T09:33:07Z",
+      "message": "Hello, I'm interested but my financing isn't finalized yet. Can I reserve the property or is it strictly first come first served?"
+    },
+    {
+      "id": "d8e9fab0-c1d2-4e3f-4a5b-6c7d8e9fab0c",
+      "email": "linda.dejong@yahoo.com",
+      "phoneNumber": "+31 6 14311830",
+      "dateCreated": "2025-12-06T15:17:44Z",
+      "message": "Hi, just curious about typical closing times. If we make an offer today, how soon could we move in?"
+    },
+    {
+      "id": "e9fab0c1-d2e3-4f4a-5b6c-7d8e9fab0c1d",
+      "email": "kevin.bakker@proton.me",
+      "phoneNumber": "+31 6 84955073",
+      "dateCreated": "2025-12-07T11:45:28Z",
+      "message": "Good morning, we're very motivated buyers! Just sold our house and need to find something quickly. Available for viewing anytime this week."
+    },
+    {
+      "id": "fab0c1d2-e3f4-4a5b-6c7d-8e9fab0c1d2e",
+      "email": "nicole.janssen@icloud.com",
+      "phoneNumber": "+31 6 17676573",
+      "dateCreated": "2025-12-07T17:29:13Z",
+      "message": "Hello, I saw the property online. Not sure if it's the right fit. Could you arrange a quick 15-minute walkthrough?"
+    },
+    {
+      "id": "ab0c1d2e-3f4a-5b6c-7d8e-9fab0c1d2e3f",
+      "email": "richard.vos@live.nl",
+      "phoneNumber": "+31 6 40037471",
+      "dateCreated": "2025-12-08T08:52:36Z",
+      "message": "Hi, the listing mentions garden access. How large is the garden exactly? Are there photos of the outdoor space?"
+    },
+    {
+      "id": "b0c1d2e3-f4a5-6c7d-8e9f-ab0c1d2e3f4a",
+      "email": "monica.hendriks@ziggo.nl",
+      "phoneNumber": "+31 6 55814676",
+      "dateCreated": "2025-12-08T14:38:59Z",
+      "message": "Good afternoon, we're downsizing and this apartment is perfect. We need to sell our current home first. Can we make a conditional offer?"
+    },
+    {
+      "id": "c1d2e3f4-a5b6-7d8e-9fab-0c1d2e3f4a5b",
+      "email": "patrick.dijkstra@xs4all.nl",
+      "phoneNumber": "+31 6 82158246",
+      "dateCreated": "2025-12-09T10:11:24Z",
+      "message": "Hello, just window shopping for now. Might be interested in 8-12 months. Could you add me to your newsletter?"
+    },
+    {
+      "id": "d2e3f4a5-b6c7-8e9f-ab0c-1d2e3f4a5b6c",
+      "email": "rachel.vermeer@gmail.com",
+      "phoneNumber": "+31 6 20604745",
+      "dateCreated": "2025-12-09T16:04:47Z",
+      "message": "Hi, we absolutely need to see this property! Our current place is being sold and we're desperate. Can we view tomorrow morning?"
+    },
+    {
+      "id": "e3f4a5b6-c7d8-9fab-0c1d-2e3f4a5b6c7d",
+      "email": "gerard.schouten@hotmail.com",
+      "phoneNumber": "+31 6 87421048",
+      "dateCreated": "2025-12-10T08:27:32Z",
+      "message": "Good morning, I'm interested in the property but concerned about future value. How's the market trend in this neighborhood?"
+    },
+    {
+      "id": "f4a5b6c7-d8e9-ab0c-1d2e-3f4a5b6c7d8e",
+      "email": "jennifer.linden@outlook.com",
+      "phoneNumber": "+31 6 93668980",
+      "dateCreated": "2025-12-10T13:51:18Z",
+      "message": "Hello, could you clarify what's included in the sale? Are kitchen appliances and light fixtures staying?"
+    },
+    {
+      "id": "a5b6c7d8-e9fa-b0c1-d2e3-4f5a6b7c8d9e",
+      "email": "brian.koning@yahoo.com",
+      "phoneNumber": "+31 6 51763904",
+      "dateCreated": "2025-12-11T09:16:05Z",
+      "message": "Hi, we're first-time buyers and pre-approved for a mortgage. The house looks amazing! Can we schedule a viewing for this weekend?"
+    },
+    {
+      "id": "b6c7d8e9-fab0-c1d2-e3f4-5a6b7c8d9eaf",
+      "email": "melissa.visser@proton.me",
+      "phoneNumber": "+31 6 91018765",
+      "dateCreated": "2025-12-11T15:42:39Z",
+      "message": "Good afternoon, just browsing different options. Not in a rush. Could you send details about upcoming listings in similar price range?"
+    },
+    {
+      "id": "c7d8e9fa-b0c1-d2e3-f4a5-6b7c8d9eafb0",
+      "email": "victor.smit@icloud.com",
+      "phoneNumber": "+31 6 37359017",
+      "dateCreated": "2025-12-12T08:05:21Z",
+      "message": "Hello, we need to move immediately! Current landlord is selling our rental. Is this available now? Can we make an urgent offer?"
+    },
+    {
+      "id": "d8e9fab0-c1d2-e3f4-a5b6-7c8d9eafb0c1",
+      "email": "amanda.dekker@live.nl",
+      "phoneNumber": "+31 6 46178454",
+      "dateCreated": "2025-12-12T11:28:47Z",
+      "message": "Hi, I'm comparing several properties. Could you send the full technical report and any building inspection documents?"
+    },
+    {
+      "id": "e9fab0c1-d2e3-f4a5-b6c7-8d9eafb0c1d2",
+      "email": "dennis.peters@ziggo.nl",
+      "phoneNumber": "+31 6 73260556",
+      "dateCreated": "2025-11-01T14:39:52Z",
+      "message": "Good afternoon, we're looking to invest in Amsterdam real estate. Is this property suitable for short-term rentals?"
+    },
+    {
+      "id": "fab0c1d2-e3f4-a5b6-c7d8-9eafb0c1d2e3",
+      "email": "christine.bosman@xs4all.nl",
+      "phoneNumber": "+31 6 53487227",
+      "dateCreated": "2025-11-02T10:22:15Z",
+      "message": "Hello, I noticed there's a balcony. What direction does it face? Does it get good sunlight?"
+    },
+    {
+      "id": "0c1d2e3f-4a5b-6c7d-8e9f-afb0c1d2e3f4",
+      "email": "greg.mulder@gmail.com",
+      "phoneNumber": "+31 6 03337385",
+      "dateCreated": "2025-11-03T16:07:38Z",
+      "message": "Hi, we're urgently looking and this is our top choice! Can we submit a bid today without viewing? We trust the photos."
+    },
+    {
+      "id": "1d2e3f4a-5b6c-7d8e-9fab-0c1d2e3f4a5b",
+      "email": "helen.klein@hotmail.com",
+      "phoneNumber": "+31 6 77686412",
+      "dateCreated": "2025-11-04T08:44:29Z",
+      "message": "Good morning, just exploring the market. No immediate plans but keeping options open. Do you have market reports available?"
+    },
+    {
+      "id": "2e3f4a5b-6c7d-8e9f-ab0c-1d2e3f4a5b6c",
+      "email": "jonathan.dejong@outlook.com",
+      "phoneNumber": "+31 6 15233805",
+      "dateCreated": "2025-11-05T13:18:54Z",
+      "message": "Hello, the property looks great! We have a large dog. Are pets allowed in the building?"
+    },
+    {
+      "id": "3f4a5b6c-7d8e-9fab-0c1d-2e3f4a5b6c7d",
+      "email": "patricia.bakker@yahoo.com",
+      "phoneNumber": "+31 6 58876966",
+      "dateCreated": "2025-11-06T11:35:16Z",
+      "message": "Hi, I'm interested in making an offer but need to see comparable sales in the area first. Can you provide that information?"
+    },
+    {
+      "id": "4a5b6c7d-8e9f-ab0c-1d2e-3f4a5b6c7d8e",
+      "email": "walter.janssen@proton.me",
+      "phoneNumber": "+31 6 99454106",
+      "dateCreated": "2025-11-07T17:52:41Z",
+      "message": "Good evening, we're relocating for work and need accommodation ASAP. Is there any flexibility on move-in date?"
+    },
+    {
+      "id": "5b6c7d8e-9fab-0c1d-2e3f-4a5b6c7d8e9f",
+      "email": "deborah.vos@icloud.com",
+      "phoneNumber": "+31 6 95667712",
+      "dateCreated": "2025-11-08T09:29:07Z",
+      "message": "Hello, just curious about the neighborhood vibe. Is it family-friendly? Are there parks nearby for children?"
+    },
+    {
+      "id": "6c7d8e9f-ab0c-1d2e-3f4a-5b6c7d8e9fa0",
+      "email": "ryan.hendriks@live.nl",
+      "phoneNumber": "+31 6 88216337",
+      "dateCreated": "2025-11-09T14:16:33Z",
+      "message": "Hi, we need a place urgently as our lease expires next month. The apartment looks perfect! Can we fast-track the process?"
+    },
+    {
+      "id": "7d8e9fab-0c1d-2e3f-4a5b-6c7d8e9fab0c",
+      "email": "angela.dijkstra@ziggo.nl",
+      "phoneNumber": "+31 6 82544120",
+      "dateCreated": "2025-11-10T10:48:19Z",
+      "message": "Good morning, I'm interested but need more time to secure financing. Would the seller consider holding it for a few weeks?"
+    },
+    {
+      "id": "8e9fab0c-1d2e-3f4a-5b6c-7d8e9fab0c1d",
+      "email": "brandon.vermeer@xs4all.nl",
+      "phoneNumber": "+31 6 54921906",
+      "dateCreated": "2025-11-11T16:33:42Z",
+      "message": "Hello, just browsing listings online. Not sure when I'll be ready to buy. Maybe sometime next year."
+    },
+    {
+      "id": "9fab0c1d-2e3f-4a5b-6c7d-8e9fab0c1d2e",
+      "email": "carol.schouten@gmail.com",
+      "phoneNumber": "+31 6 64207041",
+      "dateCreated": "2025-11-12T08:21:56Z",
+      "message": "Hi, we're very interested and want to make a competitive offer! Our financing is ready. What's the current bidding situation?"
+    },
+    {
+      "id": "ffcfbb64-3a0e-44d7-abf1-f434692eb145",
+      "email": "tyler.linden@hotmail.com",
+      "phoneNumber": "+31 6 81249450",
+      "dateCreated": "2025-11-13T13:57:28Z",
+      "message": "Good afternoon, I saw the listing and it looks nice. Could you email me the floor plan and energy certificate?"
+    },
+    {
+      "id": "888d8c6c-4e71-4a5c-a165-a4448b43ae06",
+      "email": "diane.koning@outlook.com",
+      "phoneNumber": "+31 6 83381259",
+      "dateCreated": "2025-11-14T09:42:13Z",
+      "message": "Hello, we're moving from Den Haag to Amsterdam for work. The property fits our needs perfectly! Can we schedule a viewing today?"
+    },
+    {
+      "id": "bfb94b90-9d24-4ecc-97a0-8a702a391609",
+      "email": "jacob.visser@yahoo.com",
+      "phoneNumber": "+31 6 67329181",
+      "dateCreated": "2025-11-15T15:09:47Z",
+      "message": "Hi, I'm just researching the market. Not planning to buy until I find the perfect place. Do you have a buyer's guide?"
+    },
+    {
+      "id": "34cad69b-798f-4d0b-a14b-13cbd80d2cd7",
+      "email": "karen.smit@proton.me",
+      "phoneNumber": "+31 6 85778228",
+      "dateCreated": "2025-11-16T11:26:35Z",
+      "message": "Good morning, we need to relocate within 3 weeks! Is this property available immediately after closing?"
+    },
+    {
+      "id": "4874fd44-69cc-4236-a090-99738b894226",
+      "email": "nathan.dekker@icloud.com",
+      "phoneNumber": "+31 6 86437297",
+      "dateCreated": "2025-11-17T17:14:09Z",
+      "message": "Hello, I'm interested but the commute to work is a concern. Could you provide information about public transportation options?"
+    },
+    {
+      "id": "b9a1c87e-d3d3-4731-9548-0a65a45a88ae",
+      "email": "olivia.peters@live.nl",
+      "phoneNumber": "+31 6 42038172",
+      "dateCreated": "2025-11-18T08:38:52Z",
+      "message": "Hi, the property looks amazing! We're pre-qualified and ready to make an offer. What's the asking price exactly?"
+    },
+    {
+      "id": "a5b6c7d8-e9fa-b0c1-d2e3-f4a5b6c7d8e9",
+      "email": "eric.bosman@ziggo.nl",
+      "phoneNumber": "+31 6 21891534",
+      "dateCreated": "2025-11-19T14:03:27Z",
+      "message": "Good afternoon, just window shopping for now. Might consider buying in a year or so. Can you send your newsletter?"
+    },
+    {
+      "id": "b6c7d8e9-fab0-c1d2-e3f4-a5b6c7d8e9fa",
+      "email": "rachel.mulder@xs4all.nl",
+      "phoneNumber": "+31 6 13961962",
+      "dateCreated": "2025-11-20T10:51:14Z",
+      "message": "Hello, we're international relocating to Amsterdam. What are the tax implications for foreign buyers?"
+    },
+    {
+      "id": "c7d8e9fa-b0c1-d2e3-f4a5-b6c7d8e9fab0",
+      "email": "sean.klein@gmail.com",
+      "phoneNumber": "+31 6 24502277",
+      "dateCreated": "2025-11-21T16:27:48Z",
+      "message": "Hi, I love the area! We're ready to proceed quickly. Can we see it this week and potentially make an offer?"
+    },
+    {
+      "id": "d8e9fab0-c1d2-e3f4-a5b6-c7d8e9fab0c1",
+      "email": "tracy.dejong@hotmail.com",
+      "phoneNumber": "+31 6 99626304",
+      "dateCreated": "2025-11-22T09:15:33Z",
+      "message": "Good morning, I'm comparing several neighborhoods. Could you provide crime statistics and school ratings for the area?"
+    },
+    {
+      "id": "e9fab0c1-d2e3-f4a5-b6c7-d8e9fab0c1d2",
+      "email": "vincent.bakker@outlook.com",
+      "phoneNumber": "+31 6 63240747",
+      "dateCreated": "2025-11-23T13:44:21Z",
+      "message": "Hello, we're urgently searching and this property is our top pick! Can we schedule multiple viewings to bring family members?"
+    },
+    {
+      "id": "fab0c1d2-e3f4-a5b6-c7d8-e9fab0c1d2e3",
+      "email": "wendy.janssen@yahoo.com",
+      "phoneNumber": "+31 6 58591965",
+      "dateCreated": "2025-11-24T08:58:06Z",
+      "message": "Hi, just browsing for future reference. Planning to move in about 18 months. Do you offer buyer consultations?"
+    },
+    {
+      "id": "0c1d2e3f-4a5b-6c7d-8e9f-fab0c1d2e3f4",
+      "email": "adam.vos@proton.me",
+      "phoneNumber": "+31 6 23785815",
+      "dateCreated": "2025-11-25T15:31:49Z",
+      "message": "Good afternoon, the property looks perfect but we need to sell our current home first. Can we make our offer conditional?"
+    },
+    {
+      "id": "80288554-9984-4f3c-9dd3-b1dea77115ed",
+      "email": "betty.hendriks@icloud.com",
+      "phoneNumber": "+31 6 75310411",
+      "dateCreated": "2025-11-26T11:07:24Z",
+      "message": "Hello, we're desperate to find a place! Our temporary housing ends next week. Is this available for immediate occupancy?"
+    },
+    {
+      "id": "cf8eead9-02cc-4534-b722-fd8239b68000",
+      "email": "carlos.dijkstra@live.nl",
+      "phoneNumber": "+31 6 57342452",
+      "dateCreated": "2025-11-27T17:52:18Z",
+      "message": "Hi, I'm interested in the property as an investment. What's the rental yield potential in this area?"
+    },
+    {
+      "id": "69c5ec9d-3bb9-4fd7-815f-d5fcfeaaf8ac",
+      "email": "donna.vermeer@ziggo.nl",
+      "phoneNumber": "+31 6 61179112",
+      "dateCreated": "2025-11-28T09:29:53Z",
+      "message": "Good morning, just curious about typical negotiation room on asking price. Are sellers usually flexible?"
+    },
+    {
+      "id": "658950c3-fef8-4dac-bf72-3e1d00bb9720",
+      "email": "edward.schouten@xs4all.nl",
+      "phoneNumber": "+31 6 81478665",
+      "dateCreated": "2025-11-29T14:16:37Z",
+      "message": "Hello, we absolutely love this place! We're cash buyers and can close very quickly. When can we discuss terms?"
+    },
+    {
+      "id": "2f292d9a-34e0-4559-993e-8295b253abbf",
+      "email": "frances.linden@gmail.com",
+      "phoneNumber": "+31 6 61686459",
+      "dateCreated": "2025-11-30T10:43:12Z",
+      "message": "Hi, I'm a single professional looking for my first home. The apartment seems ideal. Could we arrange a viewing soon?"
+    },
+    {
+      "id": "c57a52d0-e305-4b41-88c8-f12f424535f2",
+      "email": "george.koning@hotmail.com",
+      "phoneNumber": "+31 6 80022740",
+      "dateCreated": "2025-12-01T16:19:45Z",
+      "message": "Good afternoon, just exploring options. No rush to buy. Could you add me to alerts for similar properties?"
+    },
+    {
+      "id": "f3e94724-8360-429f-82fc-0b70ecfd77a5",
+      "email": "hannah.visser@outlook.com",
+      "phoneNumber": "+31 6 29404235",
+      "dateCreated": "2025-12-02T08:55:29Z",
+      "message": "Hello, we're relocating from Groningen for my partner's job. The house is perfect! Can we view it this weekend?"
+    },
+    {
+      "id": "e26f979b-21a8-4f89-aa08-8eb238eee594",
+      "email": "ian.smit@yahoo.com",
+      "phoneNumber": "+31 6 93846360",
+      "dateCreated": "2025-12-03T13:32:54Z",
+      "message": "Hi, I noticed the property has been on the market for a while. Has there been much interest? Is the price negotiable?"
+    },
+    {
+      "id": "3c94d5a9-8150-4da5-991b-05dd8c012d43",
+      "email": "julia.dekker@proton.me",
+      "phoneNumber": "+31 6 58226892",
+      "dateCreated": "2025-12-04T09:18:37Z",
+      "message": "Good morning, we need to find something urgently! My company is transferring me next month. Can we expedite everything?"
+    },
+    {
+      "id": "054604ac-eb76-408c-8742-a70a16245886",
+      "email": "kyle.peters@icloud.com",
+      "phoneNumber": "+31 6 44272729",
+      "dateCreated": "2025-12-05T15:04:22Z",
+      "message": "Hello, just browsing different options. Not in any hurry. Do you have open house events planned?"
+    },
+    {
+      "id": "00e29b59-f981-47cb-b937-a58328a4a082",
+      "email": "laura.bosman@live.nl",
+      "phoneNumber": "+31 6 46918008",
+      "dateCreated": "2025-12-06T11:41:08Z",
+      "message": "Hi, the property looks great! We're first-time buyers and a bit nervous about the process. Can you guide us through it?"
+    },
+    {
+      "id": "cda6e047-6a60-4fdf-ba6b-d4401122eec6",
+      "email": "michael.mulder@ziggo.nl",
+      "phoneNumber": "+31 6 84977929",
+      "dateCreated": "2025-12-07T17:27:53Z",
+      "message": "Good evening, we want to make an offer above asking! The property is exactly what we've been looking for. Available tomorrow?"
+    },
+    {
+      "id": "ed80d41b-393b-4770-ae02-afb4acd8df76",
+      "email": "nancy.klein@xs4all.nl",
+      "phoneNumber": "+31 6 52653201",
+      "dateCreated": "2025-12-08T08:14:26Z",
+      "message": "Hello, I'm interested but concerned about future resale value. What's your perspective on the market outlook?"
+    },
+    {
+      "id": "405cc1fe-86fa-4501-a46f-ef13b5f94cf0",
+      "email": "oscar.dejong@gmail.com",
+      "phoneNumber": "+31 6 79890040",
+      "dateCreated": "2025-12-09T13:51:41Z",
+      "message": "Hi, we're comparing multiple properties this week. Could you send all documentation so we can review before viewing?"
+    },
+    {
+      "id": "2a546341-1eae-4bd2-94e8-ad6a0d2dd073",
+      "email": "paula.bakker@hotmail.com",
+      "phoneNumber": "+31 6 26528718",
+      "dateCreated": "2025-12-10T09:36:19Z",
+      "message": "Good morning, just exploring possibilities. Maybe interested in 6-12 months. Could you keep me informed of new listings?"
+    },
+    {
+      "id": "0fe6d854-3942-4022-854a-65fc9abc22f0",
+      "email": "quentin.janssen@outlook.com",
+      "phoneNumber": "+31 6 95427101",
+      "dateCreated": "2025-12-11T15:23:04Z",
+      "message": "Hello, we're ready to make a strong offer! Just sold our property and have funds available. Can we meet this week?"
+    },
+    {
+      "id": "44377423-343e-499d-a962-8e42ebb8f9c8",
+      "email": "rebecca.vos@yahoo.com",
+      "phoneNumber": "+31 6 13330326",
+      "dateCreated": "2025-12-12T10:58:47Z",
+      "message": "Hi, the apartment looks nice but I need more information about HOA rules and monthly fees before proceeding."
+    }
+  ]
+}

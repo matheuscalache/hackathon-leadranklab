@@ -1,0 +1,365 @@
+{
+  "normalization_rules": [
+    "lowercase",
+    "unicode_nfkc_normalization",
+    "hyphen_slash_underscore_to_space",
+    "remove_non_alphanumeric_punctuation",
+    "collapse_whitespace"
+  ],
+  "vocabulary": [
+    {
+      "id": "a1b2c3d4-e5f6-47a8-b9c0-d1e2f3a4b5c6",
+      "canonical_term": "request_viewing",
+      "surface_forms_en": [
+        "schedule a viewing",
+        "arrange a viewing",
+        "book a viewing",
+        "schedule viewing",
+        "book viewing",
+        "viewing",
+        "view it"
+      ],
+      "surface_forms_nl": [
+        "bezichtiging plannen",
+        "bezichtiging regelen",
+        "bezichtiging boeken",
+        "plan bezichtiging",
+        "boek bezichtiging",
+        "bezichtiging",
+        "bekijken"
+      ],
+      "sentiment": "hot",
+      "category": "action_intent"
+    },
+    {
+      "id": "b2c3d4e5-f6a7-48b9-c0d1-e2f3a4b5c6d7",
+      "canonical_term": "request_virtual_viewing",
+      "surface_forms_en": [
+        "virtual tour",
+        "video call",
+        "remote viewing"
+      ],
+      "surface_forms_nl": [
+        "virtuele rondleiding",
+        "videogesprek",
+        "bezichtiging op afstand"
+      ],
+      "sentiment": "warm",
+      "category": "action_intent"
+    },
+    {
+      "id": "c3d4e5f6-a7b8-49c0-d1e2-f3a4b5c6d7e8",
+      "canonical_term": "intend_make_offer",
+      "surface_forms_en": [
+        "make an offer",
+        "submit an offer",
+        "offer",
+        "bid",
+        "bidding"
+      ],
+      "surface_forms_nl": [
+        "bod doen",
+        "bod uitbrengen",
+        "bod",
+        "bieden",
+        "aan het bieden"
+      ],
+      "sentiment": "hot",
+      "category": "action_intent"
+    },
+    {
+      "id": "d4e5f6a7-b8c9-4ad1-e2f3-a4b5c6d7e8f9",
+      "canonical_term": "offer_above_asking",
+      "surface_forms_en": [
+        "offer above asking",
+        "above asking price",
+        "offer above asking price"
+      ],
+      "surface_forms_nl": [
+        "bod boven vraagprijs",
+        "boven de vraagprijs",
+        "bod boven de vraagprijs"
+      ],
+      "sentiment": "hot",
+      "category": "action_intent"
+    },
+    {
+      "id": "e5f6a7b8-c9d0-4be2-f3a4-b5c6d7e8f9a0",
+      "canonical_term": "negotiate_price",
+      "surface_forms_en": [
+        "price negotiable",
+        "open to negotiation",
+        "flexible on price",
+        "below asking price",
+        "lower offer"
+      ],
+      "surface_forms_nl": [
+        "prijs bespreekbaar",
+        "open voor onderhandeling",
+        "flexibel met prijs",
+        "onder de vraagprijs",
+        "lager bod"
+      ],
+      "sentiment": "warm",
+      "category": "action_intent"
+    },
+    {
+      "id": "f6a7b8c9-d0e1-4cf3-a4b5-c6d7e8f9a0b1",
+      "canonical_term": "urgent_timing",
+      "surface_forms_en": [
+        "asap",
+        "urgent",
+        "urgently",
+        "immediately",
+        "right away",
+        "expedite",
+        "fast track",
+        "move immediately"
+      ],
+      "surface_forms_nl": [
+        "zsm",
+        "urgent",
+        "dringend",
+        "onmiddellijk",
+        "direct",
+        "versnellen",
+        "snel doorgaan",
+        "meteen verhuizen"
+      ],
+      "sentiment": "hot",
+      "category": "timing"
+    },
+    {
+      "id": "a7b8c9d0-e1f2-4da4-b5c6-d7e8f9a0b1c2",
+      "canonical_term": "near_term_timing",
+      "surface_forms_en": [
+        "today",
+        "tomorrow",
+        "this week",
+        "this weekend",
+        "by friday"
+      ],
+      "surface_forms_nl": [
+        "vandaag",
+        "morgen",
+        "deze week",
+        "dit weekend",
+        "voor vrijdag"
+      ],
+      "sentiment": "hot",
+      "category": "timing"
+    },
+    {
+      "id": "b8c9d0e1-f2a3-4eb5-c6d7-e8f9a0b1c2d3",
+      "canonical_term": "medium_term_timing",
+      "surface_forms_en": [
+        "within two months",
+        "within three weeks",
+        "in the next two weeks"
+      ],
+      "surface_forms_nl": [
+        "binnen twee maanden",
+        "binnen drie weken",
+        "in de komende twee weken"
+      ],
+      "sentiment": "warm",
+      "category": "timing"
+    },
+    {
+      "id": "c9d0e1f2-a3b4-4fc6-d7e8-f9a0b1c2d3e4",
+      "canonical_term": "long_term_timing",
+      "surface_forms_en": [
+        "next year",
+        "in a few months",
+        "six to twelve months",
+        "next summer",
+        "eighteen months"
+      ],
+      "surface_forms_nl": [
+        "volgend jaar",
+        "over een paar maanden",
+        "zes tot twaalf maanden",
+        "volgende zomer",
+        "achttien maanden"
+      ],
+      "sentiment": "cold",
+      "category": "timing"
+    },
+    {
+      "id": "d0e1f2a3-b4c5-40d7-e8f9-a0b1c2d3e4f5",
+      "canonical_term": "financing_ready",
+      "surface_forms_en": [
+        "pre approved",
+        "pre qualified",
+        "mortgage approved",
+        "financing ready",
+        "fully financed",
+        "funds available"
+      ],
+      "surface_forms_nl": [
+        "vooraf goedgekeurd",
+        "vooraf gekwalificeerd",
+        "hypotheek goedgekeurd",
+        "financiering geregeld",
+        "volledig gefinancierd",
+        "geld beschikbaar"
+      ],
+      "sentiment": "hot",
+      "category": "financial_readiness"
+    },
+    {
+      "id": "e1f2a3b4-c5d6-41e8-f9a0-b1c2d3e4f5a6",
+      "canonical_term": "cash_buyer",
+      "surface_forms_en": [
+        "cash buyer",
+        "cash ready",
+        "cash buyers"
+      ],
+      "surface_forms_nl": [
+        "contante koper",
+        "contant klaar",
+        "contante kopers"
+      ],
+      "sentiment": "hot",
+      "category": "financial_readiness"
+    },
+    {
+      "id": "f2a3b4c5-d6e7-42f9-a0b1-c2d3e4f5a6b7",
+      "canonical_term": "sold_current_home",
+      "surface_forms_en": [
+        "sold our home",
+        "sold our house",
+        "sold our apartment"
+      ],
+      "surface_forms_nl": [
+        "ons huis verkocht",
+        "onze woning verkocht",
+        "ons appartement verkocht"
+      ],
+      "sentiment": "hot",
+      "category": "financial_readiness"
+    },
+    {
+      "id": "a3b4c5d6-e7f8-43a0-b1c2-d3e4f5a6b7c8",
+      "canonical_term": "financing_not_ready",
+      "surface_forms_en": [
+        "financing not finalized",
+        "need more time to secure financing",
+        "secure financing"
+      ],
+      "surface_forms_nl": [
+        "financiering niet rond",
+        "meer tijd nodig voor financiering",
+        "financiering regelen"
+      ],
+      "sentiment": "cold",
+      "category": "financial_readiness"
+    },
+    {
+      "id": "b4c5d6e7-f8a9-44b1-c2d3-e4f5a6b7c8d9",
+      "canonical_term": "need_to_sell_first",
+      "surface_forms_en": [
+        "need to sell first",
+        "need to sell our current home first",
+        "sell our house first"
+      ],
+      "surface_forms_nl": [
+        "eerst verkopen",
+        "eerst ons huis verkopen",
+        "eerst woning verkopen"
+      ],
+      "sentiment": "cold",
+      "category": "financial_readiness"
+    },
+    {
+      "id": "c5d6e7f8-a9b0-45c2-d3e4-f5a6b7c8d9e0",
+      "canonical_term": "high_confidence_interest",
+      "surface_forms_en": [
+        "very interested",
+        "absolutely love",
+        "perfect for us",
+        "top choice",
+        "ready to proceed quickly",
+        "very motivated"
+      ],
+      "surface_forms_nl": [
+        "zeer geïnteresseerd",
+        "absoluut verliefd",
+        "perfect voor ons",
+        "topkeuze",
+        "klaar om snel door te gaan",
+        "zeer gemotiveerd"
+      ],
+      "sentiment": "hot",
+      "category": "sentiment_confidence"
+    },
+    {
+      "id": "d6e7f8a9-b0c1-46d3-e4f5-a6b7c8d9e0f1",
+      "canonical_term": "browsing_exploring",
+      "surface_forms_en": [
+        "just browsing",
+        "window shopping",
+        "exploring options",
+        "just curious",
+        "not actively looking",
+        "no rush",
+        "not in a hurry"
+      ],
+      "surface_forms_nl": [
+        "alleen kijken",
+        "rondkijken",
+        "opties verkennen",
+        "gewoon nieuwsgierig",
+        "niet actief zoekend",
+        "geen haast",
+        "niet gehaast"
+      ],
+      "sentiment": "cold",
+      "category": "sentiment_confidence"
+    },
+    {
+      "id": "e7f8a9b0-c1d2-47e4-f5a6-b7c8d9e0f1a2",
+      "canonical_term": "uncertain_interest",
+      "surface_forms_en": [
+        "not sure",
+        "maybe",
+        "trying to understand",
+        "not sure if its worth continuing"
+      ],
+      "surface_forms_nl": [
+        "niet zeker",
+        "misschien",
+        "proberen te begrijpen",
+        "niet zeker of het de moeite waard is"
+      ],
+      "sentiment": "cold",
+      "category": "sentiment_confidence"
+    },
+    {
+      "id": "f8a9b0c1-d2e3-48f5-a6b7-c8d9e0f1a2b3",
+      "canonical_term": "request_documents",
+      "surface_forms_en": [
+        "floor plan",
+        "energy label",
+        "energy certificate",
+        "inspection report",
+        "technical report",
+        "documentation",
+        "photos",
+        "details"
+      ],
+      "surface_forms_nl": [
+        "plattegrond",
+        "energielabel",
+        "energiecertificaat",
+        "bouwkundig rapport",
+        "technisch rapport",
+        "documentatie",
+        "foto's",
+        "details"
+      ],
+      "sentiment": "warm",
+      "category": "action_intent"
+    }
+  ]
+}
