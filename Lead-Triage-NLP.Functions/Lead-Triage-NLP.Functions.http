@@ -1,0 +1,12 @@
+@Lead_Triage_NLP_Functions_HostAddress = http://localhost:5145
+
+GET {{Lead_Triage_NLP_Functions_HostAddress}}/contact-requests/
+Accept: application/json
+
+GET {{Lead_Triage_NLP_Functions_HostAddress}}/vocabulary/
+Accept: application/json
+
+GET {{Lead_Triage_NLP_Functions_HostAddress}}/healt-check/
+Accept: application/json
+
+###

@@ -1,0 +1,9 @@
+*.cs
+*.csproj
+.git*
+.vscode
+local.settings.json
+test
+obj
+bin/Debug
+.DS_Store
