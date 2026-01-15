@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>TF-IDF Lead Scoring - Agent Triage</title>
+  <style>
+    :root {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 14px;
+      background-color: #f5f5f7;
+      color: #1f2933;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+    }
+
+    .page {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 24px 16px 40px;
+    }
+
+    h1 {
+      font-size: 24px;
+      margin: 0 0 4px;
+    }
+
+    .subheading {
+      font-size: 13px;
+      color: #6b7280;
+      margin-bottom: 20px;
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+      padding: 12px 16px;
+      margin-bottom: 16px;
+      background-color: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+      align-items: flex-end;
+    }
+
+    .filter-group {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      min-width: 180px;
+    }
+
+    .filter-group label {
+      font-size: 12px;
+      font-weight: 500;
+      color: #4b5563;
+    }
+
+    .filter-row {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .filter-row span {
+      font-size: 12px;
+      color: #6b7280;
+    }
+
+    input[type="number"],
+    input[type="date"],
+    select {
+      padding: 6px 8px;
+      border-radius: 6px;
+      border: 1px solid #d1d5db;
+      font: inherit;
+      min-width: 0;
+    }
+
+    input[type="number"]:focus,
+    input[type="date"]:focus,
+    select:focus {
+      outline: none;
+      border-color: #2563eb;
+      box-shadow: 0 0 0 1px rgba(37, 99, 235, 0.2);
+    }
+
+    .filters-actions {
+      margin-left: auto;
+    }
+
+    .btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: none;
+      font: inherit;
+      cursor: pointer;
+      background-color: #1d4ed8;
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    .btn.secondary {
+      background-color: #e5e7eb;
+      color: #111827;
+      margin-right: 8px;
+    }
+
+    .table-container {
+      background-color: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+      overflow: hidden;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+    }
+
+    thead {
+      background-color: #f9fafb;
+    }
+
+    th,
+    td {
+      padding: 10px 12px;
+      text-align: left;
+      border-bottom: 1px solid #e5e7eb;
+      font-size: 13px;
+    }
+
+    th {
+      font-weight: 600;
+      color: #4b5563;
+      user-select: none;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    th.sortable span {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    th.sortable .sort-indicator {
+      font-size: 10px;
+      opacity: 0.4;
+    }
+
+    th.sortable.active .sort-indicator {
+      opacity: 1;
+    }
+
+    td {
+      color: #111827;
+      vertical-align: middle;
+    }
+
+    td:last-child {
+      display: flex;
+      align-items: center;
+    }
+
+    tbody tr:hover {
+      background-color: #f9fafb;
+    }
+
+    tbody tr.done {
+      background-color: #e5e7eb;
+      opacity: 0.6;
+    }
+
+    tbody tr.done:hover {
+      background-color: #d1d5db;
+    }
+
+    .done-checkbox {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid #d1d5db;
+      background-color: #f9fafb;
+      font-size: 12px;
+      color: #111827;
+      cursor: pointer;
+      margin-right: 8px;
+      height: 28px;
+      box-sizing: border-box;
+    }
+
+    .done-checkbox:hover {
+      background-color: #e5e7eb;
+    }
+
+    .done-checkbox input[type="checkbox"] {
+      cursor: pointer;
+      margin: 0;
+    }
+
+    .score-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 40px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .score-high {
+      background-color: #dcfce7;
+      color: #166534;
+    }
+
+    .score-medium {
+      background-color: #fef9c3;
+      color: #854d0e;
+    }
+
+    .score-low {
+      background-color: #fee2e2;
+      color: #b91c1c;
+    }
+
+    .badge {
+      display: inline-flex;
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 1px solid #e5e7eb;
+      font-size: 11px;
+      color: #6b7280;
+    }
+
+    .email-link {
+      color: #1d4ed8;
+      text-decoration: none;
+    }
+
+    .email-link:hover {
+      text-decoration: underline;
+    }
+
+    .email-link.disabled {
+      color: #9ca3af;
+      cursor: not-allowed;
+      pointer-events: none;
+    }
+
+    .action-btn {
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid #d1d5db;
+      background-color: #f9fafb;
+      font-size: 12px;
+      cursor: pointer;
+      height: 28px;
+      box-sizing: border-box;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .action-btn:hover {
+      background-color: #e5e7eb;
+    }
+
+    .action-btn:disabled {
+      background-color: #f3f4f6;
+      color: #9ca3af;
+      cursor: not-allowed;
+      border-color: #e5e7eb;
+    }
+
+    .link-button {
+      border: none;
+      padding: 0;
+      background: none;
+      color: #1d4ed8;
+      cursor: pointer;
+      font: inherit;
+      font-size: 12px;
+    }
+
+    .link-button:hover {
+      text-decoration: underline;
+    }
+
+    .table-footer {
+      padding: 8px 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: #6b7280;
+    }
+
+    .summary-chip {
+      padding: 2px 8px;
+      border-radius: 999px;
+      background-color: #f3f4f6;
+      margin-left: 6px;
+      font-size: 11px;
+      color: #4b5563;
+    }
+
+    /* Modal */
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background-color: rgba(15, 23, 42, 0.35);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 50;
+    }
+
+    .modal {
+      background-color: #ffffff;
+      border-radius: 10px;
+      max-width: 640px;
+      width: 100%;
+      max-height: 80vh;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.25);
+    }
+
+    .modal-header {
+      padding: 12px 16px;
+      border-bottom: 1px solid #e5e7eb;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .modal-title {
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    .modal-close {
+      border: none;
+      background: none;
+      cursor: pointer;
+      font-size: 18px;
+      line-height: 1;
+      color: #6b7280;
+    }
+
+    .modal-body {
+      padding: 12px 16px 16px;
+      overflow: auto;
+      font-size: 13px;
+      color: #111827;
+      white-space: pre-wrap;
+    }
+
+    .modal-meta {
+      margin-bottom: 8px;
+      font-size: 12px;
+      color: #6b7280;
+    }
+
+    @media (max-width: 768px) {
+      .filters {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .filters-actions {
+        margin-left: 0;
+      }
+
+      th,
+      td {
+        padding: 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <h1>Lead triage - TF-IDF scoring</h1>
+    <p class="subheading">
+      Prioritized list of incoming leads based on TF-IDF and rule based intent scoring.
+    </p>
+
+    <div class="filters">
+      <div class="filter-group">
+        <label>Priority</label>
+        <select id="priorityFilter">
+          <option value="">All</option>
+          <option value="High">High</option>
+          <option value="Medium">Medium</option>
+          <option value="Low">Low</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label>Score range</label>
+        <div class="filter-row">
+          <input type="number" id="scoreMin" placeholder="Min" min="0" max="1" step="0.01" />
+          <span>to</span>
+          <input type="number" id="scoreMax" placeholder="Max" min="0" max="1" step="0.01" />
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <label>Created from</label>
+        <input type="date" id="dateFrom" />
+      </div>
+
+      <div class="filter-group">
+        <label>Created to</label>
+        <input type="date" id="dateTo" />
+      </div>
+
+      <div class="filter-group">
+        <label>Status</label>
+        <select id="statusFilter">
+          <option value="">All</option>
+          <option value="open">Open</option>
+          <option value="done">Done</option>
+        </select>
+      </div>
+
+      <div class="filters-actions">
+        <button class="btn secondary" id="clearFilters">Clear filters</button>
+        <button class="btn" id="applyFilters">Apply filters</button>
+      </div>
+    </div>
+
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th class="sortable" data-sort-key="score">
+              <span>Score<span class="sort-indicator">▲▼</span></span>
+            </th>
+            <th class="sortable" data-sort-key="priority">
+              <span>Priority<span class="sort-indicator">▲▼</span></span>
+            </th>
+            <th class="sortable" data-sort-key="name">
+              <span>Name<span class="sort-indicator">▲▼</span></span>
+            </th>
+            <th class="sortable" data-sort-key="email">
+              <span>Email<span class="sort-indicator">▲▼</span></span>
+            </th>
+            <th class="sortable" data-sort-key="createdAt">
+              <span>Created at<span class="sort-indicator">▲▼</span></span>
+            </th>
+            <th>Message</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="leadsBody">
+          <!-- Rows injected by JavaScript -->
+        </tbody>
+      </table>
+      <div class="table-footer">
+        <div>
+          <span id="summaryCount">0 leads</span>
+          <span id="summaryHigh" class="summary-chip">High: 0</span>
+          <span id="summaryMedium" class="summary-chip">Medium: 0</span>
+          <span id="summaryLow" class="summary-chip">Low: 0</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal-backdrop" id="messageModalBackdrop">
+    <div class="modal">
+      <div class="modal-header">
+        <div class="modal-title">Lead message</div>
+        <button class="modal-close" id="modalCloseButton" aria-label="Close message">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-meta" id="modalMeta"></div>
+        <div id="modalMessage"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Sample data that could come from the TF-IDF scoring service
+    const leads = [
+      {
+        id: "lead-1",
+        name: "Anna de Vries",
+        email: "anna@example.com",
+        score: 0.91,
+        priority: "High",
+        createdAt: "2025-12-08T10:15:00Z",
+        message:
+          "Hello, I saw the listing for Prinsengracht 214 and I am very interested. We have already sold our current apartment and would like to schedule a viewing this week if possible. Please let me know the available times.",
+        done: false
+      },
+      {
+        id: "lead-2",
+        name: "Mark Visser",
+        email: "mark@example.com",
+        score: 0.96,
+        priority: "High",
+        createdAt: "2025-12-09T08:30:00Z",
+        message:
+          "Good afternoon, I am considering making an offer on the property at Beethovenstraat 88. My mortgage is pre approved and I would like more information about the VvE and any upcoming maintenance.",
+        done: false
+      },
+      {
+        id: "lead-3",
+        name: "Julia van den Berg",
+        email: "julia@example.com",
+        score: 0.52,
+        priority: "Medium",
+        createdAt: "2025-12-05T14:45:00Z",
+        message:
+          "Hi, I am planning to move to Amsterdam in the next two months for work. Could you tell me if the apartment on Jan van Galenstraat is still available and what the next steps would be for a viewing.",
+        done: false
+      },
+      {
+        id: "lead-4",
+        name: "Tom Janssen",
+        email: "tom@example.com",
+        score: 0.22,
+        priority: "Low",
+        createdAt: "2025-12-01T09:10:00Z",
+        message:
+          "Hello, I am browsing options in the area and just wanted to ask if you have any similar listings coming to the market soon. I am not looking to move right away.",
+        done: false
+      },
+      {
+        id: "lead-5",
+        name: "Sara Koster",
+        email: "sara@example.com",
+        score: 0.94,
+        priority: "High",
+        createdAt: "2025-12-09T07:50:00Z",
+        message:
+          "Hi, we are searching urgently as we are expecting a baby in August. The property on Kinkerstraat looks ideal. Could we book a viewing this weekend. Also, is there storage space for a stroller.",
+        done: false
+      }
+    ];
+
+    let sortKey = "score";
+    let sortDirection = "desc"; // "asc" or "desc"
+
+    function formatDate(isoString) {
+      const d = new Date(isoString);
+      const options = {
+        year: "numeric",
+        month: "short",
+        day: "2-digit",
+        hour: "2-digit",
+        minute: "2-digit"
+      };
+      return d.toLocaleString(undefined, options);
+    }
+
+    function getScoreClass(score) {
+      if (score >= 20) return "score-high";
+      if (score >= 10) return "score-medium";
+      if (score >= 0) return "score-neutral";
+      if (score >= -30) return "score-medium-low";
+      return "score-low";
+    }
+
+    function renderTable() {
+      const tbody = document.getElementById("leadsBody");
+      tbody.innerHTML = "";
+
+      const filtered = applyFilterLogic(leads.slice());
+      const sorted = applySortLogic(filtered);
+
+      let highCount = 0;
+      let mediumCount = 0;
+      let lowCount = 0;
+
+      sorted.forEach((lead) => {
+        if (lead.priority === "High") highCount += 1;
+        if (lead.priority === "Medium") mediumCount += 1;
+        if (lead.priority === "Low") lowCount += 1;
+
+        const tr = document.createElement("tr");
+        if (lead.done) {
+          tr.classList.add("done");
+        }
+
+        const tdScore = document.createElement("td");
+        const scoreSpan = document.createElement("span");
+        scoreSpan.className = `score-pill ${getScoreClass(lead.score)}`;
+        scoreSpan.textContent = lead.score.toFixed(2);
+        tdScore.appendChild(scoreSpan);
+        tr.appendChild(tdScore);
+
+        const tdPriority = document.createElement("td");
+        const prioSpan = document.createElement("span");
+        prioSpan.className = "badge";
+        prioSpan.textContent = lead.priority;
+        tdPriority.appendChild(prioSpan);
+        tr.appendChild(tdPriority);
+
+        const tdName = document.createElement("td");
+        tdName.textContent = lead.name;
+        tr.appendChild(tdName);
+
+        const tdEmail = document.createElement("td");
+        const emailLink = document.createElement("a");
+        emailLink.className = "email-link";
+        emailLink.href = `mailto:${lead.email}`;
+        emailLink.textContent = lead.email;
+        if (lead.done) {
+          emailLink.classList.add("disabled");
+        }
+        tdEmail.appendChild(emailLink);
+        tr.appendChild(tdEmail);
+
+        const tdCreated = document.createElement("td");
+        tdCreated.textContent = formatDate(lead.createdAt);
+        tr.appendChild(tdCreated);
+
+        const tdMessage = document.createElement("td");
+        const viewButton = document.createElement("button");
+        viewButton.className = "link-button";
+        viewButton.textContent = "View message";
+        viewButton.addEventListener("click", () => openMessageModal(lead));
+        tdMessage.appendChild(viewButton);
+        tr.appendChild(tdMessage);
+
+        const tdActions = document.createElement("td");
+        
+        const doneCheckboxWrapper = document.createElement("label");
+        doneCheckboxWrapper.className = "done-checkbox";
+        const doneCheckbox = document.createElement("input");
+        doneCheckbox.type = "checkbox";
+        doneCheckbox.checked = lead.done;
+        doneCheckbox.addEventListener("change", (e) => {
+          lead.done = e.target.checked;
+          if (lead.done) {
+            tr.classList.add("done");
+            emailLink.classList.add("disabled");
+            replyButton.disabled = true;
+          } else {
+            tr.classList.remove("done");
+            emailLink.classList.remove("disabled");
+            replyButton.disabled = false;
+          }
+        });
+        doneCheckboxWrapper.appendChild(doneCheckbox);
+        const doneLabel = document.createElement("span");
+        doneLabel.textContent = "Done";
+        doneCheckboxWrapper.appendChild(doneLabel);
+        tdActions.appendChild(doneCheckboxWrapper);
+        
+        const replyButton = document.createElement("button");
+        replyButton.className = "action-btn";
+        replyButton.textContent = "Reply";
+        replyButton.disabled = lead.done;
+        replyButton.addEventListener("click", () => {
+          window.location.href = `mailto:${lead.email}?subject=Re:%20Your%20inquiry`;
+        });
+        tdActions.appendChild(replyButton);
+        tr.appendChild(tdActions);
+
+        tbody.appendChild(tr);
+      });
+
+      document.getElementById("summaryCount").textContent = `${sorted.length} leads`;
+      document.getElementById(
+        "summaryHigh"
+      ).textContent = `High: ${highCount}`;
+      document.getElementById(
+        "summaryMedium"
+      ).textContent = `Medium: ${mediumCount}`;
+      document.getElementById("summaryLow").textContent = `Low: ${lowCount}`;
+      updateSortIndicators();
+    }
+
+    function applyFilterLogic(items) {
+      const scoreMin = parseFloat(
+        document.getElementById("scoreMin").value || ""
+      );
+      const scoreMax = parseFloat(
+        document.getElementById("scoreMax").value || ""
+      );
+      const dateFrom = document.getElementById("dateFrom").value;
+      const dateTo = document.getElementById("dateTo").value;
+      const statusFilter = document.getElementById("statusFilter").value;
+      const priorityFilter = document.getElementById("priorityFilter").value;
+
+      return items.filter((lead) => {
+        if (!isNaN(scoreMin) && lead.score < scoreMin) return false;
+        if (!isNaN(scoreMax) && lead.score > scoreMax) return false;
+
+        if (dateFrom) {
+          const fromTime = new Date(dateFrom).getTime();
+          const leadTime = new Date(lead.createdAt).getTime();
+          if (leadTime < fromTime) return false;
+        }
+
+        if (dateTo) {
+          const toTime = new Date(dateTo).getTime();
+          const leadTime = new Date(lead.createdAt).getTime();
+          // include the whole day
+          if (leadTime > toTime + 24 * 60 * 60 * 1000) return false;
+        }
+
+        if (statusFilter) {
+          if (statusFilter === "done" && !lead.done) return false;
+          if (statusFilter === "open" && lead.done) return false;
+        }
+
+        if (priorityFilter && lead.priority !== priorityFilter) return false;
+
+        return true;
+      });
+    }
+
+    function applySortLogic(items) {
+      return items.sort((a, b) => {
+        let valA = a[sortKey];
+        let valB = b[sortKey];
+
+        if (sortKey === "createdAt") {
+          valA = new Date(a.createdAt).getTime();
+          valB = new Date(b.createdAt).getTime();
+        }
+
+        if (typeof valA === "string") {
+          valA = valA.toLowerCase();
+          valB = valB.toLowerCase();
+        }
+
+        if (valA < valB) return sortDirection === "asc" ? -1 : 1;
+        if (valA > valB) return sortDirection === "asc" ? 1 : -1;
+        return 0;
+      });
+    }
+
+    function updateSortIndicators() {
+      const headers = document.querySelectorAll("th.sortable");
+      headers.forEach((th) => {
+        th.classList.remove("active");
+        const key = th.getAttribute("data-sort-key");
+        if (key === sortKey) {
+          th.classList.add("active");
+          const indicator = th.querySelector(".sort-indicator");
+          if (indicator) {
+            indicator.textContent =
+              sortDirection === "asc" ? "▲" : "▼";
+          }
+        } else {
+          const indicator = th.querySelector(".sort-indicator");
+          if (indicator) {
+            indicator.textContent = "▲▼";
+          }
+        }
+      });
+    }
+
+    function openMessageModal(lead) {
+      document.getElementById("modalMeta").textContent =
+        `${lead.name} · ${lead.email} · ${formatDate(lead.createdAt)} · Score ${lead.score.toFixed(2)} (${lead.priority})`;
+      document.getElementById("modalMessage").textContent = lead.message;
+      document.getElementById("messageModalBackdrop").style.display = "flex";
+    }
+
+    function closeMessageModal() {
+      document.getElementById("messageModalBackdrop").style.display = "none";
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      renderTable();
+
+      document
+        .getElementById("applyFilters")
+        .addEventListener("click", renderTable);
+
+      document
+        .getElementById("clearFilters")
+        .addEventListener("click", () => {
+          document.getElementById("scoreMin").value = "";
+          document.getElementById("scoreMax").value = "";
+          document.getElementById("dateFrom").value = "";
+          document.getElementById("dateTo").value = "";
+          document.getElementById("statusFilter").value = "";
+          document.getElementById("priorityFilter").value = "";
+          renderTable();
+        });
+
+      document
+        .getElementById("modalCloseButton")
+        .addEventListener("click", closeMessageModal);
+      document
+        .getElementById("messageModalBackdrop")
+        .addEventListener("click", (e) => {
+          if (e.target.id === "messageModalBackdrop") {
+            closeMessageModal();
+          }
+        });
+
+      const headers = document.querySelectorAll("th.sortable");
+      headers.forEach((th) => {
+        th.addEventListener("click", () => {
+          const key = th.getAttribute("data-sort-key");
+          if (sortKey === key) {
+            sortDirection = sortDirection === "asc" ? "desc" : "asc";
+          } else {
+            sortKey = key;
+            sortDirection = key === "createdAt" ? "desc" : "asc";
+          }
+          renderTable();
+        });
+      });
+    });
+  </script>
+</body>
+</html>
